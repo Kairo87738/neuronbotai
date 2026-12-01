@@ -63,7 +63,7 @@ Apabila Anda ingin menjalankan atau mengembangkan kode sumber proyek ini di komp
    npm install
 4. Jalankan server pengembangan lokal dengan perintah:
    npm run dev
-5. Buka tautan lokal yang muncul di terminal (biasanya http://localhost:5173) melalui browser.
+5. Buka tautan neuronbotai.vercel.app0 melalui browser.
 
 ---
 
